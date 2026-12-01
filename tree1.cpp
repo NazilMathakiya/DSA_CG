@@ -36,3 +36,4 @@ int main() {
 
     return 0;
 }
+//find count of total node , and leaf node find
